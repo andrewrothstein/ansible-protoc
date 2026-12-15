@@ -1,5 +1,5 @@
 ---
-protoc_ver: '36.2'
+protoc_ver: '37.0'
 protoc_os_map:
   Linux: linux
   Darwin: osx
@@ -1421,3 +1421,22 @@ protoc_checksums:
     win32: sha256:031777688173e6414cfaead74da4c16d7cf2da490bca4e0d0c2458008587f105
     # https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip
     win64: sha256:f0c128dc0d8492eceece83bb459a4c0e316764b929ffbf1aa416357fd644edd3
+  '37.0':
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip
+    linux-aarch_64: sha256:65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-ppcle_64.zip
+    linux-ppcle_64: sha256:8a6739dd9f8fff4bb7d246e7df883627b64956704c4327a8ab9ffaca30570708
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-s390_64.zip
+    linux-s390_64: sha256:781a146bf3a45e28c91133e0c7af4ffcfe3967d31180ada4e19dd51f2c633b00
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_32.zip
+    linux-x86_32: sha256:5af96a8f32acdb50d1a77c8978694a88e7850621dd0b0f9236967a3d2038dfd0
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip
+    linux-x86_64: sha256:afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-aarch_64.zip
+    osx-aarch_64: sha256:72926acc267c6da43ae81b8d1ba099c700a6a453d517e44ee12980f05cd59be5
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-x86_64.zip
+    osx-x86_64: sha256:2ae4e1a0ca71e5739b744671869cce9fde774191d49da2fe88a945c2f8429cea
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win32.zip
+    win32: sha256:64001ae7d7ab23245e11e6583528328704ed6644e6cee47024233ce628ce2b61
+    # https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip
+    win64: sha256:52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54
