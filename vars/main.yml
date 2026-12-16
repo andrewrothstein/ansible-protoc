@@ -1,7 +1,14 @@
 ---
 protoc_os: '{{ protoc_os_map[ansible_facts["system"]] }}'
 protoc_arch: '{{ protoc_arch_map[ansible_facts["architecture"]] }}'
-protoc_platform: '{{ protoc_os }}-{{ protoc_arch }}'
+# upstream renamed the s390x asset from linux-s390x to linux-s390_64; older
+# releases only have the old name, so fall back to it when the new key is absent
+protoc_platform_current: '{{ protoc_os }}-{{ protoc_arch }}'
+protoc_platform_legacy: '{{ protoc_platform_current | replace("s390_64", "s390x") }}'
+protoc_platform: >-
+  {{ protoc_platform_current
+     if protoc_platform_current in protoc_checksums[protoc_ver]
+     else protoc_platform_legacy }}
 protoc_zip: protoc-{{ protoc_ver }}-{{ protoc_platform }}.zip
 protoc_tmp_zip: /tmp/{{ protoc_zip }}
 protoc_url: '{{ protoc_mirror }}/v{{ protoc_ver }}/{{ protoc_zip }}'
