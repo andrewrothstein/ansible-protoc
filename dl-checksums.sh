@@ -46,6 +46,6 @@ dl_ver() {
     dl "$ver" win64
 }
 
-for v in "${@:-37.0}"; do
+for v in "${@:-37.1}"; do
     dl_ver "$v"
 done
